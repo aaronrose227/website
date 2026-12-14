@@ -178,19 +178,20 @@ main {
   color: var(--heading);
   font-weight: 700;
   font-size: 17px; line-height: 1.33333;
-  margin: 1.66667em 0 .88889em;
+  margin: 3.5em 0 1.25em;
 }
-@media (min-width: 48rem) { .prose h2 { font-size: 15px; margin: 2em 0 1em; } }
+@media (min-width: 48rem) { .prose h2 { font-size: 15px; } }
 
 /* ---------- Publications ---------- */
 
 .pubs { list-style: none; margin: 0; }
-.pubs li { margin-bottom: 1em; }
+.pubs li { margin-bottom: 1.75em; }
 .pubs .t { display: block; }
-.pubs .au, .pubs .v { display: block; font-size: .875em; }
-.pubs .v { color: var(--muted-2); }
+.pubs .au, .pubs .v { display: block; font-size: .875em; line-height: 1.6; }
+.pubs .au { margin-top: 8px; }
+.pubs .v { margin-top: 2px; color: var(--muted-2); }
 
-.pubs .btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+.pubs .btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
 .prose .pubs .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   height: 36px; padding: 0 12px;

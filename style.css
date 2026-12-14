@@ -11,6 +11,7 @@
   --muted-2: #6a7282;   /* venues, notes, captions */
   --nav: inherit;       /* inactive nav links */
   --link: #16a34a;      /* links + active nav item */
+  --btn: #15803d;       /* publication buttons (a shade darker for legibility) */
   --dot: #22c55e;       /* active nav dot */
   --icon: #99a1af;
 
@@ -29,6 +30,7 @@
     --muted-2: #99a1af;
     --nav: #99a1af;
     --link: #4ade80;
+    --btn: #4ade80;
     --dot: #22c55e;
     --icon: #6a7282;
   }
@@ -182,28 +184,36 @@ main {
 
 /* ---------- Publications ---------- */
 
-.pubs { list-style: none; margin: 0 0 .5em; }
+.pubs { list-style: none; margin: 0; }
 .pubs li { margin-bottom: 1em; }
-.pubs .au { display: block; }
-.pubs .venue, .pubs .pub-links, .prose .note {
-  font-family: var(--sans);
-  font-size: .875rem; line-height: 1.25rem;
+.pubs .t { display: block; }
+.pubs .au, .pubs .v { display: block; font-size: .875em; }
+.pubs .v { color: var(--muted-2); }
+
+.pubs .btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+.prose .pubs .btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  height: 36px; padding: 0 12px;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--btn) 35%, transparent);
+  background: color-mix(in srgb, var(--btn) 10%, transparent);
+  color: var(--btn);
+  font-family: var(--sans); font-size: 14px; font-weight: 500; line-height: 1; white-space: nowrap;
+  text-decoration: none;
+  transition: background-color .15s, border-color .15s;
 }
-.pubs .venue { display: block; margin-top: .25rem; color: var(--muted-2); }
-.pubs .pub-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .5rem; }
-.prose .pubs .pub-links a {
-  display: inline-flex; align-items: center; gap: .375rem;
-  color: var(--muted-2); font-weight: 400; text-decoration: none;
-  transition: opacity .15s cubic-bezier(.4, 0, .2, 1);
+.prose .pubs .btn:hover {
+  background: color-mix(in srgb, var(--btn) 18%, transparent);
+  border-color: color-mix(in srgb, var(--btn) 60%, transparent);
 }
-.prose .pubs .pub-links a:hover { opacity: .6; }
-.pub-links .i {
-  width: 14px; height: 14px;
+.pubs .btn .i {
+  width: 15px; height: 15px;
   fill: none; stroke: currentColor; stroke-width: 2;
   stroke-linecap: round; stroke-linejoin: round;
 }
-.pub-links .wired { height: 11px; width: auto; fill: currentColor; }
-.prose .note { margin-top: .5em; color: var(--muted-2); }
+.pubs .btn .wired { height: 13px; width: auto; fill: currentColor; }
+
+.prose .note { margin-top: 0; font-size: .875em; color: var(--muted-2); }
 
 /* ---------- Gallery ---------- */
 

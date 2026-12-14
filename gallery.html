@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery · Aaron Rose</title>
+<meta name="description" content="Some of the golf courses Aaron Rose has been lucky enough to play.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gallery · Aaron Rose">
+<meta property="og:site_name" content="Aaron Rose">
+<link rel="icon" href="ar-logo-regular.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@105,800&family=Inter:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <aside class="side">
+    <div class="side-inner">
+      <div class="brand">
+        <a class="logo" href="index.html"><img src="ar-logo-regular.svg" width="36" height="36" alt="Aaron Rose"></a>
+        <h1 class="name name-mobile"><a href="index.html">Aaron Rose</a></h1>
+      </div>
+      <nav class="nav" aria-label="Pages">
+        <div class="nav-list">
+          <div class="nav-item"><span class="dot"></span><a href="index.html">About</a></div>
+          <div class="nav-item active"><span class="dot"></span><a href="gallery.html" aria-current="page">Gallery</a></div>
+        </div>
+      </nav>
+    </div>
+  </aside>
+
+  <main>
+    <h1 class="name name-desktop"><a href="index.html">Aaron Rose</a></h1>
+
+    <div class="content">
+      <div class="col">
+        <div class="prose">
+          <p>Some of the courses I have been lucky enough to play (mainly through Oxford).</p>
+        </div>
+
+        <!-- To add a photo: put it next to this file (named golf-....jpg) and copy one <figure> block.
+             The link and image both point at the photo; the caption is the course and place. -->
+        <div class="gallery">
+          <figure>
+            <a href="golf-royal-county-down.jpg"><img src="golf-royal-county-down.jpg" alt="Royal County Down Golf Club" loading="lazy"></a>
+            <figcaption>Royal County Down Golf Club, Northern Ireland</figcaption>
+          </figure>
+          <figure>
+            <a href="golf-sentosa.jpg"><img src="golf-sentosa.jpg" alt="Sentosa Golf Club" loading="lazy"></a>
+            <figcaption>Sentosa Golf Club, Singapore</figcaption>
+          </figure>
+          <figure>
+            <a href="golf-royal-st-georges.jpg"><img src="golf-royal-st-georges.jpg" alt="Royal St George's Golf Club" loading="lazy"></a>
+            <figcaption>Royal St George's Golf Club, England</figcaption>
+          </figure>
+          <figure>
+            <a href="golf-sunningdale.jpg"><img src="golf-sunningdale.jpg" alt="Sunningdale Golf Club" loading="lazy"></a>
+            <figcaption>Sunningdale Golf Club, England</figcaption>
+          </figure>
+          <figure class="wide">
+            <a href="golf-fairmont-whistler-1.jpg"><img src="golf-fairmont-whistler-1.jpg" alt="Fairmont Chateau Whistler Golf Club" loading="lazy"></a>
+            <figcaption>Fairmont Chateau Whistler Golf Club, Canada</figcaption>
+          </figure>
+          <figure>
+            <a href="golf-royal-porthcawl.jpg"><img src="golf-royal-porthcawl.jpg" alt="Royal Porthcawl Golf Club" loading="lazy"></a>
+            <figcaption>Royal Porthcawl Golf Club, Wales</figcaption>
+          </figure>
+          <figure>
+            <a href="golf-fairmont-whistler-2.jpg"><img src="golf-fairmont-whistler-2.jpg" alt="Fairmont Chateau Whistler Golf Club" loading="lazy"></a>
+            <figcaption>Fairmont Chateau Whistler Golf Club, Canada</figcaption>
+          </figure>
+          <!-- Real photo template:
+          <figure>
+            <a href="golf-royal-county-down.jpg"><img src="golf-royal-county-down.jpg" alt="Royal County Down" loading="lazy"></a>
+            <figcaption>Royal County Down, Northern Ireland</figcaption>
+          </figure>
+          -->
+        </div>
+
+        <dialog class="lightbox" aria-label="Photo viewer" tabindex="-1">
+          <img alt="">
+          <p class="cap"></p>
+          <button class="lb-prev" aria-label="Previous photo">&#8249;</button>
+          <button class="lb-next" aria-label="Next photo">&#8250;</button>
+          <button class="lb-close" aria-label="Close">&times;</button>
+        </dialog>
+      </div>
+    </div>
+
+    <footer>
+      <div>© 2026 Aaron Rose.</div>
+      <div class="social">
+        <a href="mailto:aaron.rose@new.ox.ac.uk" title="Email"><span class="sr-only">Email</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg></a>
+        <a href="https://github.com/aaronrose227" title="GitHub"><span class="sr-only">GitHub</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=l2LSjZsAAAAJ" title="Google Scholar"><span class="sr-only">Google Scholar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+        <a href="https://www.linkedin.com/in/aaron-rose1/" title="LinkedIn"><span class="sr-only">LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      </div>
+    </footer>
+  </main>
+
+</div>
+<script>
+  // Gallery lightbox: click a photo to view it large; arrows/swipe-free buttons to move; Esc or click outside to close.
+  (() => {
+    const links = [...document.querySelectorAll('.gallery a')];
+    const box = document.querySelector('.lightbox');
+    if (!links.length || !box) return;
+    const img = box.querySelector('img'), cap = box.querySelector('.cap');
+    let i = 0;
+    const show = n => {
+      i = (n + links.length) % links.length;
+      const a = links[i];
+      img.src = a.href;
+      img.alt = a.querySelector('img').alt;
+      cap.textContent = a.closest('figure').querySelector('figcaption')?.textContent || '';
+    };
+    links.forEach((a, n) => a.addEventListener('click', e => { e.preventDefault(); show(n); box.showModal(); box.focus(); }));
+    box.querySelector('.lb-prev').onclick = () => show(i - 1);
+    box.querySelector('.lb-next').onclick = () => show(i + 1);
+    box.querySelector('.lb-close').onclick = () => box.close();
+    box.addEventListener('click', e => { if (e.target === box) box.close(); });
+    box.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') show(i - 1);
+      if (e.key === 'ArrowRight') show(i + 1);
+    });
+  })();
+</script>
+</body>
+</html>

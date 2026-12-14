@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <circle cx="500" cy="500" r="460" fill="#00A23B"/>
+  <g fill="#FFFFFF">
+    <rect x="253" y="253" width="494" height="70"/>
+    <rect x="253" y="253" width="70" height="494"/>
+    <rect x="465" y="253" width="70" height="494"/>
+    <rect x="677" y="253" width="70" height="282"/>
+    <rect x="253" y="465" width="494" height="70"/>
+    <polygon points="535,535 584.5,535 747,697.5 747,747 697.5,747 535,584.5"/>
+  </g>
+</svg>

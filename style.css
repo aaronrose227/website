@@ -190,6 +190,7 @@ main {
 .pubs .au, .pubs .v { display: block; font-size: .875em; line-height: 1.6; }
 .pubs .au { margin-top: 8px; }
 .pubs .v { margin-top: 2px; color: var(--muted-2); }
+.pubs .v b { color: var(--heading); font-weight: 700; }  /* accepted venue tag, e.g. [ICLR 2027] */
 
 .pubs .btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
 .prose .pubs .btn {
